@@ -1,16 +1,11 @@
-# 🏥 Medical AI Assistant
+Medical AI Assistant
 
 > An advanced **Agentic AI** medical assistant that analyzes PDFs, medical images, lab reports, and executes complex medical tasks using multi-agent orchestration.
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue.svg)
-![Streamlit](https://img.shields.io/badge/Streamlit-1.38-red.svg)
-![LangChain](https://img.shields.io/badge/LangChain-0.2-green.svg)
-![OpenAI](https://img.shields.io/badge/OpenAI-GPT--4o-purple.svg)
-![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 ---
 
-## 🌟 Features
+## Features
 
 - 📄 **PDF Analysis** - Extract and analyze medical reports, prescriptions, discharge summaries
 - 🖼️ **Medical Image Analysis** - Interpret X-rays, MRIs, CT scans, skin lesions (GPT-4 Vision)
@@ -26,12 +21,10 @@
 
 ## 🏗️ Architecture
 
-
 python -m venv venv
 venv\Scripts\activate
 
 streamlit run app/main.py
-
 
 medical-ai-assistant/
 │
@@ -85,5 +78,3 @@ medical-ai-assistant/
 ├── requirements.txt               # Python dependencies
 ├── run.py                         # Startup script
 └── README.md                      # This file
-
-
